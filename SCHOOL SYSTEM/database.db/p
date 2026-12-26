@@ -1,0 +1,9 @@
+from app import db, User
+db.create_all()
+db.session.add(User(username="student1",password="123",role="student"))
+db.session.add(User(username="teacher1",password="123",role="teacher"))
+db.session.add(User(username="parent1",password="123",role="parent"))
+db.session.add(User(username="admin1",password="123",role="admin"))
+
+db.session.commit()
+exit()

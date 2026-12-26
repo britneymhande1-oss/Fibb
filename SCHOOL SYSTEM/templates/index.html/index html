@@ -1,0 +1,16 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>school system home</title>
+        <link rel ="stylesheet" href="{{url_for ('static',filename='style.css')}}">
+        </head>
+        <body>
+            <hl> WELcome to the School Management System</hl>
+            <a href="/student">student</a>|
+            <a href="/teacher">teacher</a>|
+            <a href="/parent">parent</a>|
+            <a href="/admin">admin</a>| 
+            <p>Display general information about the school and new updates.</p>
+        </nav>
+        </body>
+        </html>
